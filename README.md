@@ -1,4 +1,4 @@
-<h1 align="center">Abdul Rafay <img src="https://img.shields.io/badge/✔️-Verified-blue?style=flat-square" alt="Verified Badge"></h1>
+<h1 align="center">Abdul Rafay </h1>
 
 <h3 align="center">💻 Junior Developer (C++ / Java) | 3D Engine Design • Graphics Programming • Game Tech</h3>
 
